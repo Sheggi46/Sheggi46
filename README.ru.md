@@ -4,23 +4,24 @@
 
 ## Привет, я Shaggy!
 
-Пишу на **Python**. Делаю Telegram-ботов и консольные утилиты для повседневных задач. Оба проекта ниже можно попробовать локально без токенов и установки зависимостей.
+Пишу на **Python**. Собираю Telegram-ботов и автоматизирую повседневные задачи. Выбери проект, чтобы открыть код, примеры и инструкцию по запуску.
 
-<a href="https://github.com/Sheggi46/watchpost"><img src="assets/watchpost.png" width="49%" alt="Watchpost · Telegram bot"></a>
-<a href="https://github.com/Sheggi46/sortkit"><img src="assets/sortkit.png" width="49%" alt="Sortkit · Python CLI"></a>
+Для начала попробуй [запись в барбершоп](https://github.com/Sheggi46/bookflow) или [скачай пример Excel-отчёта](https://github.com/Sheggi46/datapulse/raw/main/example.xlsx).
 
-### [Watchpost](https://github.com/Sheggi46/watchpost)
+### Запись, заявки и обработка данных
 
-Следит за стабильными релизами GitHub и присылает ссылку в Telegram. Если отправка не удалась, бот повторит попытку при следующей проверке.
+<table>
+<tr><td width="50%" valign="top"><a href="https://github.com/Sheggi46/bookflow"><img src="assets/bookflow.png" alt="BookFlow"></a><br><br><strong><a href="https://github.com/Sheggi46/bookflow">BookFlow</a></strong><br>Онлайн-запись в барбершоп. База не позволит двум посетителям занять один час.<br><br><sub>Flask · SQLite</sub></td><td width="50%" valign="top"><a href="https://github.com/Sheggi46/leadforge"><img src="assets/leadforge.png" alt="LeadForge"></a><br><br><strong><a href="https://github.com/Sheggi46/leadforge">LeadForge</a></strong><br>Собирает заявки в Telegram. Владелец видит детали и меняет статус сделки.<br><br><sub>Telegram · SQLite</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/Sheggi46/neurodesk"><img src="assets/neurodesk.png" alt="NeuroDesk"></a><br><br><strong><a href="https://github.com/Sheggi46/neurodesk">NeuroDesk</a></strong><br>Выделяет главное из документов. С локальными моделями расшифровывает голосовые и делает ИИ-сводки.<br><br><sub>Telegram · Whisper · Ollama</sub></td><td width="50%" valign="top"><a href="https://github.com/Sheggi46/datapulse"><img src="assets/datapulse.png" alt="DataPulse"></a><br><br><strong><a href="https://github.com/Sheggi46/datapulse">DataPulse</a></strong><br>Объединяет CSV с продажами и строит Excel-отчёт по дням и каналам.<br><br><sub>openpyxl · Decimal</sub></td></tr>
+</table>
 
-`Telegram Bot API` · `GitHub REST API` · `SQLite`
+### Мониторинг и автоматизация
 
-### [Sortkit](https://github.com/Sheggi46/sortkit)
-
-Показывает, куда попадёт каждый файл из загрузок. После сортировки можно вернуть файлы обратно. При отмене утилита пропускает изменённые файлы и занятые имена.
-
-`pathlib` · `SHA-256` · `JSON Lines`
+<table>
+<tr><td width="50%" valign="top"><a href="https://github.com/Sheggi46/pricehawk"><img src="assets/pricehawk.png" alt="PriceHawk"></a><br><br><strong><a href="https://github.com/Sheggi46/pricehawk">PriceHawk</a></strong><br>Следит за ценой товара в JSON и сообщает, когда она опускается до заданной суммы.<br><br><sub>HTTP · Decimal · SQLite</sub></td><td width="50%" valign="top"><a href="https://github.com/Sheggi46/servereye"><img src="assets/servereye.png" alt="ServerEye"></a><br><br><strong><a href="https://github.com/Sheggi46/servereye">ServerEye</a></strong><br>Проверяет доступность HTTP-сервиса и сообщает о сбое и восстановлении без повторных оповещений.<br><br><sub>HTTP · SQLite · Telegram</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/Sheggi46/watchpost"><img src="assets/watchpost.png" alt="Watchpost"></a><br><br><strong><a href="https://github.com/Sheggi46/watchpost">Watchpost</a></strong><br>Присылает новые стабильные релизы GitHub в личный чат Telegram.<br><br><sub>Telegram · GitHub API</sub></td><td width="50%" valign="top"><a href="https://github.com/Sheggi46/sortkit"><img src="assets/sortkit.png" alt="Sortkit"></a><br><br><strong><a href="https://github.com/Sheggi46/sortkit">Sortkit</a></strong><br>Показывает план сортировки и отменяет перенос, сохраняя изменённые файлы.<br><br><sub>Python CLI · pathlib</sub></td></tr>
+</table>
 
 ---
 
-Нашёл ошибку или хочешь предложить идею? Открой обсуждение в Issues проекта [Watchpost](https://github.com/Sheggi46/watchpost/issues) или [Sortkit](https://github.com/Sheggi46/sortkit/issues).
+Для шести новых демо достаточно установить зависимости и запустить скрипт с флагом `--demo`. Для связи открой Issue в нужном проекте.
